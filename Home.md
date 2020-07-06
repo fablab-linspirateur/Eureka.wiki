@@ -15,3 +15,7 @@ Chaque composant est identifié par un code. Les différents composés sont éga
 Il existe une liste des composants nécessaires à chaque composé.
 
 Dans les mêmes rayonnages, plusieurs opérateurs peuvent rechercher des composants différents ou similaires pour assembler des composés différents. Il est donc nécessaire de différencier les composants trouvés pour chaque opérateur.
+
+La fréquence de changement de référence de composant à un emplacement est faible (<=1/an).
+
+Les casiers contenant les composants sont de la même dimension.
