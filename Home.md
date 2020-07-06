@@ -1,0 +1,17 @@
+# Bienvenue sur le wiki du projet Eureka
+
+## Objectif du projet
+
+Faciliter la recherche de références sur étagères en mettant en avant les casiers contenant les références recherchées.
+
+## Description
+
+Un élément composé de composants doit être assemblé par un opérateur.
+
+L'opérateur doit identifier les références des composants disposés dans un rayonnage.
+
+Chaque composant est identifié par un code. Les différents composés sont également identifiés par des codes.
+
+Il existe une liste des composants nécessaires à chaque composé.
+
+Dans les mêmes rayonnages, plusieurs opérateurs peuvent rechercher des composants différents ou similaires pour assembler des composés différents. Il est donc nécessaire de différencier les composants trouvés pour chaque opérateur.
