@@ -19,3 +19,15 @@ Dans les mêmes rayonnages, plusieurs opérateurs peuvent rechercher des composa
 La fréquence de changement de référence de composant à un emplacement est faible (<=1/an).
 
 Les casiers contenant les composants sont de la même dimension.
+
+## Architecture matérielle
+
+* [Araignée de câblage](../blob/master/DOC/EUREKA%20ARAIGNEE%20DE%20CABLAGE.docx)
+
+![Schéma d'architecture matérielle](./Image/materiel.svg)
+
+![Exemple d'installation à deux rayonnages](./Image/installation.svg)
+
+## Architecture logicielle
+
+[Liste des topics MQTT](topics.md)
