@@ -32,4 +32,4 @@ Les casiers contenant les composants sont de la même dimension.
 
 ## Architecture logicielle
 
-[Liste des topics MQTT](topics.md)
+[Liste des topics MQTT](./topics)
