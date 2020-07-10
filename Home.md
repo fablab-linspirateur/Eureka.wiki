@@ -26,6 +26,8 @@ Les casiers contenant les composants sont de la même dimension.
 
 ![Schéma d'architecture matérielle](./Image/materiel.svg)
 
+### Exemple d'installation à deux rayonnages
+
 ![Exemple d'installation à deux rayonnages](./Image/installation.svg)
 
 ## Architecture logicielle
