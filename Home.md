@@ -33,3 +33,7 @@ Les casiers contenant les composants sont de la même dimension.
 ## Architecture logicielle
 
 [Liste des topics MQTT](./topics)
+
+## Environnement
+
+[Jupyter Notebook](./jupyter-notebook)
