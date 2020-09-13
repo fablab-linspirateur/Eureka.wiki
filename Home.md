@@ -20,6 +20,8 @@ La fréquence de changement de référence de composant à un emplacement est fa
 
 Les casiers contenant les composants sont de la même dimension.
 
+![Cas d'utilisation](./Image/eureka.png)
+
 ## Architecture matérielle
 
 * [Araignée de câblage](../blob/master/DOC/EUREKA%20ARAIGNEE%20DE%20CABLAGE.docx)
@@ -32,7 +34,8 @@ Les casiers contenant les composants sont de la même dimension.
 
 ## Architecture logicielle
 
-[Liste des topics MQTT](./topics)
+* [Liste des topics MQTT](./topics)
+* [Rayonnage](./archi-logicielle-rayonnage)
 
 ## Environnement
 
