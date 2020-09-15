@@ -4,6 +4,10 @@
 
 ![Composants logiciels](./Image/composants_logiciels.png)
 
+## Démarrage d'un rayonnage
+
+![Démarrage d'un rayonnage](./Image/demarrage-rayonnage.png)
+
 ## Afficher un composant
 
 ![Afficher un composant](./Image/afficher-composant.png)
